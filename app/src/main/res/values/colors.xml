@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- keeping original colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- for backgrounds -->
+    <color name="bg_deep">#080D1A</color>
+    <color name="bg_dark">#0F172A</color>
+    <color name="bg_darkest">#020617</color>
+    <color name="bg_card">#12172E</color>
+    <color name="bg_surface">#0F172A</color>
+
+    <!-- primary color for the app (Indigo) -->
+    <color name="indigo_primary">#6366F1</color>
+    <color name="indigo_light">#818CF8</color>
+    <color name="indigo_soft">#A5B4FC</color>
+
+    <!-- the borders and stroke colors -->
+    <color name="border_subtle">#1E293B</color>
+    <color name="border_medium">#334155</color>
+    <color name="border_strong">#475569</color>
+
+    <!--  The text colors -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_bright">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_faint">#475569</color>
+    <color name="text_ghost">#334155</color>
+    <color name="text_invisible">#1E293B</color>
+
+    <!-- Status Colors -->
+    <color name="status_success">#22C55E</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_error">#EF4444</color>
+
+</resources>

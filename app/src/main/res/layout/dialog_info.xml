@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- info dialog layout shown when the user taps the info button on the home screen -->
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#0F172A"
+    android:padding="28dp">
+
+    <!-- small indigo accent bar at the top of the dialog -->
+    <View
+        android:id="@+id/accentBar"
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="#6366F1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- circle badge that holds the info icon -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/iconCircle"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#12172E"
+        app:cardCornerRadius="32dp"
+        app:cardElevation="0dp"
+        app:strokeColor="#6366F1"
+        app:strokeWidth="1dp"
+        app:layout_constraintTop_toBottomOf="@id/accentBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- info icon inside the badge circle -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="&#9432;"
+            android:textSize="28sp"
+            android:textColor="#818CF8"
+            android:gravity="center" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- dialog title shown below the icon -->
+    <TextView
+        android:id="@+id/dialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ABOUT THIS APP"
+        android:textSize="11sp"
+        android:textColor="#6366F1"
+        android:letterSpacing="0.2"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/iconCircle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- divider line below the title -->
+    <View
+        android:id="@+id/divider1"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1E293B"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/dialogTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- section label for the what is this block -->
+    <TextView
+        android:id="@+id/sectionWhat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="WHAT IS THIS?"
+        android:textSize="10sp"
+        android:textColor="#475569"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/divider1"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- short description of what the app does -->
+    <TextView
+        android:id="@+id/bodyWhat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Decision Persona reveals how you really make decisions — not how you think you do. Answer honestly for the most accurate result."
+        android:textSize="14sp"
+        android:textColor="#CBD5E1"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/sectionWhat"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- divider line between the two sections -->
+    <View
+        android:id="@+id/divider2"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1E293B"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/bodyWhat"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- section label for the how it works steps -->
+    <TextView
+        android:id="@+id/sectionHow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HOW IT WORKS"
+        android:textSize="10sp"
+        android:textColor="#475569"
+        android:letterSpacing="0.15"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/divider2"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- step 1 row with a numbered badge and instruction text -->
+    <LinearLayout
+        android:id="@+id/step1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/sectionHow"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- numbered circle badge for step 1 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            app:cardBackgroundColor="#6366F1"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp"
+            android:layout_marginEnd="12dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="1"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap  Start  to begin"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#94A3B8"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- step 2 row with a numbered badge and instruction text -->
+    <LinearLayout
+        android:id="@+id/step2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/step1"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- numbered circle badge for step 2 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            app:cardBackgroundColor="#6366F1"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp"
+            android:layout_marginEnd="12dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="2"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Answer each question honestly"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#94A3B8"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- step 3 row with a numbered badge and instruction text -->
+    <LinearLayout
+        android:id="@+id/step3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/step2"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- numbered circle badge for step 3 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            app:cardBackgroundColor="#6366F1"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp"
+            android:layout_marginEnd="12dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="3"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Discover your decision persona"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#94A3B8"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- close button that dismisses the dialog -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/closeInfoButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Got it"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="24dp"
+        app:backgroundTint="#6366F1"
+        app:cornerRadius="14dp"
+        app:elevation="0dp"
+        app:layout_constraintTop_toBottomOf="@id/step3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
